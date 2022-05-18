@@ -4,6 +4,8 @@ Welcome to the China-Telecom-Helper wiki!
 ### 入口地址
 
 **我>>签到(右上角)**
+
+[一些抓包教程参考](https://github.com/insoxin/China-Telecom-Helper/wiki/%E4%B8%80%E4%BA%9B%E6%95%B0%E6%8D%AE%E5%80%BC%E7%9A%84%E6%8A%93%E5%8C%85%E6%95%99%E7%A8%8B)
 ### 奖励
 金豆每月固定可兑换17元 17*12=204
 
