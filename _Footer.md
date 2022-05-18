@@ -1,1 +1,1 @@
-_Footer
+采用[知识共享署名4.0](https://creativecommons.org/licenses/by/4.0/) 国际许可协议进行许可。未经授权,禁止转载.
